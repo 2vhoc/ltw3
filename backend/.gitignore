@@ -1,0 +1,6 @@
+node_modules/
+.env
+.venv/
+mongodb_data/
+images/[0-9]*-*
+yarn.lock
